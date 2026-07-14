@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make a Font"
+  short_description: "Design, space, test, and produce digital fonts"
+  default_prompt: "Use $make-a-font to turn my lettering concept into a practical font design and production plan."
